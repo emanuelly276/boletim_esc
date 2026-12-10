@@ -6,5 +6,17 @@ public class Aluno {
     private String matricula;
     private String turma;
 
+    //CONSTRUTOR VAZIO
+
+    public Aluno {
+
+    }
+
+
+
+
+
+
+
 }
 

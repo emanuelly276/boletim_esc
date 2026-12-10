@@ -20,5 +20,32 @@ public class Aluno {
         this.turma = turma;
     }
 
+    //GETTERS E SETTERS
+
+    public String getNome() {
+        return this.nome;
+    }
+    
+    public void setNome(String Nome) {
+        this.nome = nome;
+    }
+
+
+    public String getMatricula() {
+        return this.matricula;
+    }
+    
+    public void setMatricula(String Matricula) {
+        this.matricula = matricula;
+    }
+
+    public String getTurma() {
+        return this.turma;
+    }
+    
+    public void setTurma(String Turma) {
+        this.turma = turma;
+    }
+
 }
 

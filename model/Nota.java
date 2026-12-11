@@ -11,5 +11,13 @@ public class Nota {
 
     }
 
+    //CONSTRUTOR COM PARAMETROS
+    public Nota(String nota, String notaFinal) {
+        this.nota = nota;
+        this.notaFinal = notaFinal;
+    
+    }
+
+
 
 }

@@ -13,6 +13,12 @@ public class Escola {
 
     }
 
+    //CONSTRUTOR COM PARAMETROS
+    public Escola(String escola, String diretor, String pedagoga) {
+        this.escola = escola;
+        this.diretor = diretor;
+        this.pedagoga = pedagoga;
+    }
 
 
 }

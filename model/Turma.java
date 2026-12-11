@@ -11,5 +11,12 @@ public class Turma {
 
     }
 
+    //CONSTRUTOR COM PARAMETROS
+    public Turma(String sala, String turno) {
+        this.sala = sala;
+        this.turno = turno;
+    
+    }
+
 
 }    

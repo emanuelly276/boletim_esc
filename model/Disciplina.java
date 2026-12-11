@@ -20,7 +20,21 @@ public class Disciplina {
     }
 
 
+    public String getMateria() {
+        return this.materia;
+    }
+    
+    public void setMateria(String Materia) {
+        this.materia = materia;
+    }
 
+        public String getTrimestre() {
+        return this.trimestre;
+    }
+    
+    public void setTrimestre(String Trimestre) {
+        this.trimestre = trimestre;
+    }
 
 
 }

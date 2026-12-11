@@ -12,14 +12,6 @@ public class Disciplina {
 
     }
 
-    //CONSTRUTOR COM PARAMETROS
-    public Disciplina(String materia, String trimestre) {
-        this.materia = materia;
-        this.trimestre = trimestre;
-    
-    }
-
-
 
 
 

@@ -18,5 +18,21 @@ public class Turma {
     
     }
 
+    public String getSala() {
+        return this.sala;
+    }
+    
+    public void setSala(String Sala) {
+        this.sala = sala;
+    }
+
+        public String getTurno() {
+        return this.turno;
+    }
+    
+    public void setTurno(String Turno) {
+        this.turno = turno;
+    }
+
 
 }    

@@ -18,6 +18,20 @@ public class Nota {
     
     }
 
+    public String getNota() {
+        return this.nota;
+    }
+    
+    public void setNota(String Materia) {
+        this.nota = nota;
+    }
 
+    public String getNotaFinal() {
+        return this.notaFinal;
+    }
+    
+    public void setNotaFinal(String Materia) {
+        this.notaFinal = notaFinal;
+    }
 
 }

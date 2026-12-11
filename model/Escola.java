@@ -20,5 +20,28 @@ public class Escola {
         this.pedagoga = pedagoga;
     }
 
+    public String getEscola() {
+        return this.escola;
+    }
+    
+    public void setEscola(String Escola) {
+        this.escola = escola;
+    }
+
+        public String getDiretor() {
+        return this.diretor;
+    }
+    
+    public void setDiretor(String Diretor) {
+        this.diretor = diretor;
+    }
+
+        public String getPedagoga() {
+        return this.pedagoga;
+    }
+    
+    public void setPedagoga(String Pedagoga) {
+        this.pedagoga = pedagoga;
+    }
 
 }
